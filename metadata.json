@@ -1,0 +1,5 @@
+{
+  "name": "Sepolia Lottery dApp",
+  "description": "A decentralized application to interact with a lottery smart contract on the Sepolia testnet. Connect your wallet, purchase a ticket, and see if you're the lucky winner. The manager can pick a winner to distribute the entire prize pool.",
+  "requestFramePermissions": []
+}
